@@ -1,3 +1,4 @@
+-- Output: top scorers of each major league in each season
 player_name	club_name	competition_id	season_formatted	ranking	total_goals	total_assists	total_games	avg_mins_per_goal	longest_scoring_streak_games	goals_in_longest_streak	market_value_diff
 Carlos Bacca	Club Brugge KV	BE1	2012 / 2013	1	22	4	25	94.27	8	9	6000000.00
 Ibou	Oud-Heverlee Leuven	BE1	2012 / 2013	2	17	8	28	143.06	5	5	950000.00

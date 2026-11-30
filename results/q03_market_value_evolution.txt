@@ -1,4 +1,4 @@
--- 1) Maiores subidas (%) de jogadores: fim de época vs fim da época anterior
+-- Output A: Which players had the biggest percentage rise in market value from the end of one season to the end of the next, in each league?
 player_name	club_name	club_domestic_competition	season_formatted	prev_last_market_value	last_market_value	market_value_abs_diff	market_value_rate_diff (%)
 Rubén Botta	Club Atlético Tigre	ARG1	2013	1250000.00	5000000.00	3750000.00	300.00
 Martín Tonso	Club Atlético Newell’s Old Boys	ARG1	2013	500000.00	2000000.00	1500000.00	300.00
@@ -530,7 +530,7 @@ Mathias de Amorim	FC Famalicão	PO1	2025 / 2026	1500000.00	10000000.00	8500000.0
 Luís Esteves	Gil Vicente FC	PO1	2025 / 2026	1000000.00	6000000.00	5000000.00	500.00
 Marvin Elimbi	Gil Vicente FC	PO1	2025 / 2026	750000.00	4000000.00	3250000.00	433.33
 
--- 2) Maiores descidas (%) de jogadores
+-- Output B: Which players had the biggest percentage fall in market value from the end of one season to the end of the next, in each league?
 player_name	club_name	club_domestic_competition	season_formatted	prev_last_market_value	last_market_value	market_value_abs_diff	market_value_rate_diff (%)
 Rogelio Funes Mori	Club Atlético River Plate	ARG1	2013	4000000.00	2000000.00	-2000000.00	-50.00
 Mauro Zárate	Club Atlético Vélez Sársfield	ARG1	2013	5000000.00	3000000.00	-2000000.00	-40.00
@@ -1066,7 +1066,7 @@ Ponck	Avs Futebol	PO1	2025 / 2026	600000.00	100000.00	-500000.00	-83.33
 Luuk de Jong	FC Porto	PO1	2025 / 2026	2500000.00	500000.00	-2000000.00	-80.00
 Nuno Santos	Sporting CP	PO1	2025 / 2026	9000000.00	3000000.00	-6000000.00	-66.67
 
--- 3) Jogadores com maior flutuação dentro da época (amplitude máx - mín)
+-- Output C: Which players had the largest fluctuation in market value within a single season?
 player_name	club_name	club_domestic_competition	season_formatted	n_valuations	min_market_value	max_market_value	amplitude_abs	amplitude_rate (%)	stdev_market_value
 Manuel Lanzini	Club Atlético River Plate	ARG1	2012	2	1000000.00	4000000.00	3000000.00	300.00	2121320.34
 Leandro Paredes	Club Atlético Boca Juniors	ARG1	2012	2	2500000.00	4000000.00	1500000.00	60.00	1060660.17
@@ -1615,7 +1615,7 @@ Victor Froholdt	FC Porto	PO1	2025 / 2026	3	22000000.00	50000000.00	28000000.00	1
 Andreas Schjelderup	SL Benfica	PO1	2025 / 2026	3	14000000.00	30000000.00	16000000.00	114.29	8082903.77
 Maxi Araújo	Sporting CP	PO1	2025 / 2026	3	22000000.00	35000000.00	13000000.00	59.09	6806859.29
 
--- 4) Clubes com maior valor de mercado total, por liga e época
+-- Output D: Which clubs had the highest total market value in each league and season?
 club_name	club_domestic_competition	season_formatted	total_market_value_by_club	n_players_valued
 Racing Club Asociación Civil de Avellaneda	ARG1	2012	26900000.00	15
 Club Atlético Boca Juniors	ARG1	2012	23100000.00	14
@@ -2206,7 +2206,7 @@ Sporting CP	PO1	2025 / 2026	482800000.00	26
 FC Porto	PO1	2025 / 2026	468300000.00	29
 SL Benfica	PO1	2025 / 2026	351500000.00	26
 
--- 5) Clubes com maiores subidas de valor (%)
+-- Output E: Which clubs had the biggest percentage rise in total market value from one season to the next, in each league?
 club_name	club_domestic_competition	season_formatted	total_market_value_by_club	n_players_valued	market_value_abs_diff_by_club	market_value_rate_diff_by_club (%)
 Club Atlético Belgrano	ARG1	2013	550000.00	2	400000.00	266.67
 Club Atlético Independiente de Avellaneda	ARG1	2013	900000.00	2	550000.00	157.14
@@ -2737,7 +2737,7 @@ Gil Vicente FC	PO1	2025 / 2026	44650000.00	28	14750000.00	49.33
 FC Famalicão	PO1	2025 / 2026	99800000.00	24	30300000.00	43.60
 GD Estoril Praia	PO1	2025 / 2026	57850000.00	27	15250000.00	35.80
 
--- 6) Clubes com maiores descidas de valor (%)
+-- Output F: Which clubs had the biggest percentage fall in total market value from one season to the next, in each league?
 club_name	club_domestic_competition	season_formatted	total_market_value_by_club	n_players_valued	market_value_abs_diff_by_club	market_value_rate_diff_by_club (%)
 Club Atlético Lanús	ARG1	2013	2825000.00	2	-6475000.00	-69.62
 Club Atlético Newell’s Old Boys	ARG1	2013	3850000.00	4	-7950000.00	-67.37
