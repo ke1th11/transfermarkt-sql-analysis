@@ -1,0 +1,373 @@
+﻿country_of_citizenship;month_name;n_players_expected;n_players;relative_representation (%)
+Argentina;January;148.53;248;166.97
+Argentina;February;135.35;179;132.25
+Argentina;March;148.53;216;145.43
+Argentina;April;143.74;174;121.05
+Argentina;May;148.53;141;94.93
+Argentina;June;143.74;157;109.22
+Argentina;July;148.53;137;92.24
+Argentina;August;148.53;116;78.10
+Argentina;September;143.74;114;79.31
+Argentina;October;148.53;105;70.69
+Argentina;November;143.74;92;64.00
+Argentina;December;148.53;71;47.80
+Belgium;January;104.73;154;147.04
+Belgium;February;95.44;134;140.40
+Belgium;March;104.73;128;122.22
+Belgium;April;101.36;130;128.26
+Belgium;May;104.73;119;113.63
+Belgium;June;101.36;89;87.81
+Belgium;July;104.73;100;95.48
+Belgium;August;104.73;88;84.03
+Belgium;September;101.36;69;68.07
+Belgium;October;104.73;80;76.39
+Belgium;November;101.36;76;74.98
+Belgium;December;104.73;67;63.97
+Brazil;January;232.21;316;136.08
+Brazil;February;211.61;299;141.30
+Brazil;March;232.21;334;143.84
+Brazil;April;224.72;289;128.60
+Brazil;May;232.21;270;116.27
+Brazil;June;224.72;224;99.68
+Brazil;July;232.21;204;87.85
+Brazil;August;232.21;208;89.57
+Brazil;September;224.72;181;80.54
+Brazil;October;232.21;151;65.03
+Brazil;November;224.72;127;56.51
+Brazil;December;232.21;133;57.28
+Colombia;January;82.75;122;147.43
+Colombia;February;75.41;104;137.91
+Colombia;March;82.75;99;119.64
+Colombia;April;80.08;78;97.40
+Colombia;May;82.75;108;130.51
+Colombia;June;80.08;77;96.15
+Colombia;July;82.75;73;88.22
+Colombia;August;82.75;57;68.88
+Colombia;September;80.08;81;101.15
+Colombia;October;82.75;66;79.76
+Colombia;November;80.08;57;71.18
+Colombia;December;82.75;53;64.05
+Croatia;January;54.57;84;153.93
+Croatia;February;49.73;55;110.60
+Croatia;March;54.57;63;115.45
+Croatia;April;52.81;64;121.19
+Croatia;May;54.57;58;106.29
+Croatia;June;52.81;59;111.72
+Croatia;July;54.57;52;95.29
+Croatia;August;54.57;54;98.96
+Croatia;September;52.81;47;89.00
+Croatia;October;54.57;39;71.47
+Croatia;November;52.81;36;68.17
+Croatia;December;54.57;32;58.64
+Czech Republic;January;53.98;70;129.68
+Czech Republic;February;49.19;56;113.84
+Czech Republic;March;53.98;67;124.12
+Czech Republic;April;52.24;62;118.68
+Czech Republic;May;53.98;65;120.41
+Czech Republic;June;52.24;61;116.77
+Czech Republic;July;53.98;61;113.00
+Czech Republic;August;53.98;55;101.89
+Czech Republic;September;52.24;48;91.88
+Czech Republic;October;53.98;36;66.69
+Czech Republic;November;52.24;22;42.11
+Czech Republic;December;53.98;33;61.13
+Denmark;January;103.63;169;163.08
+Denmark;February;94.44;125;132.36
+Denmark;March;103.63;124;119.66
+Denmark;April;100.29;115;114.67
+Denmark;May;103.63;120;115.80
+Denmark;June;100.29;100;99.71
+Denmark;July;103.63;98;94.57
+Denmark;August;103.63;93;89.74
+Denmark;September;100.29;74;73.79
+Denmark;October;103.63;78;75.27
+Denmark;November;100.29;70;69.80
+Denmark;December;103.63;55;53.07
+England;January;149.55;195;130.39
+England;February;136.28;156;114.47
+England;March;149.55;159;106.32
+England;April;144.72;106;73.24
+England;May;149.55;113;75.56
+England;June;144.72;75;51.82
+England;July;149.55;110;73.55
+England;August;149.55;95;63.52
+England;September;144.72;223;154.09
+England;October;149.55;190;127.05
+England;November;144.72;168;116.09
+England;December;149.55;172;115.01
+France;January;167.46;209;124.81
+France;February;152.60;215;140.89
+France;March;167.46;215;128.39
+France;April;162.05;183;112.93
+France;May;167.46;196;117.04
+France;June;162.05;167;103.05
+France;July;167.46;183;109.28
+France;August;167.46;143;85.39
+France;September;162.05;132;81.46
+France;October;167.46;104;62.10
+France;November;162.05;122;75.29
+France;December;167.46;104;62.10
+Germany;January;123.83;201;162.32
+Germany;February;112.85;154;136.46
+Germany;March;123.83;174;140.52
+Germany;April;119.84;140;116.82
+Germany;May;123.83;118;95.29
+Germany;June;119.84;107;89.29
+Germany;July;123.83;126;101.75
+Germany;August;123.83;92;74.30
+Germany;September;119.84;115;95.96
+Germany;October;123.83;86;69.45
+Germany;November;119.84;81;67.59
+Germany;December;123.83;65;52.49
+Greece;January;112.54;125;111.07
+Greece;February;102.56;141;137.48
+Greece;March;112.54;149;132.40
+Greece;April;108.91;121;111.10
+Greece;May;112.54;137;121.73
+Greece;June;108.91;115;105.59
+Greece;July;112.54;119;105.74
+Greece;August;112.54;98;87.08
+Greece;September;108.91;96;88.15
+Greece;October;112.54;84;74.64
+Greece;November;108.91;72;66.11
+Greece;December;112.54;69;61.31
+Italy;January;176.11;278;157.86
+Italy;February;160.49;261;162.63
+Italy;March;176.11;252;143.09
+Italy;April;170.43;200;117.35
+Italy;May;176.11;189;107.32
+Italy;June;170.43;164;96.23
+Italy;July;176.11;181;102.78
+Italy;August;176.11;140;79.50
+Italy;September;170.43;126;73.93
+Italy;October;176.11;104;59.05
+Italy;November;170.43;88;51.63
+Italy;December;176.11;92;52.24
+Japan;January;79.70;54;67.75
+Japan;February;72.63;55;75.73
+Japan;March;79.70;57;71.52
+Japan;April;77.13;113;146.51
+Japan;May;79.70;100;125.47
+Japan;June;77.13;92;119.28
+Japan;July;79.70;97;121.71
+Japan;August;79.70;105;131.74
+Japan;September;77.13;80;103.72
+Japan;October;79.70;75;94.10
+Japan;November;77.13;54;70.01
+Japan;December;79.70;57;71.52
+Korea, South;January;52.54;67;127.52
+Korea, South;February;47.88;58;121.14
+Korea, South;March;52.54;72;137.04
+Korea, South;April;50.84;61;119.98
+Korea, South;May;52.54;66;125.62
+Korea, South;June;50.84;44;86.55
+Korea, South;July;52.54;54;102.78
+Korea, South;August;52.54;48;91.36
+Korea, South;September;50.84;48;94.41
+Korea, South;October;52.54;36;68.52
+Korea, South;November;50.84;32;62.94
+Korea, South;December;52.54;33;62.81
+Mexico;January;52.96;82;154.83
+Mexico;February;48.26;67;138.83
+Mexico;March;52.96;56;105.74
+Mexico;April;51.25;76;148.29
+Mexico;May;52.96;49;92.52
+Mexico;June;51.25;49;95.61
+Mexico;July;52.96;52;98.19
+Mexico;August;52.96;45;84.97
+Mexico;September;51.25;47;91.71
+Mexico;October;52.96;46;86.86
+Mexico;November;51.25;27;52.68
+Mexico;December;52.96;28;52.87
+Netherlands;January;137.92;205;148.64
+Netherlands;February;125.68;174;138.45
+Netherlands;March;137.92;176;127.61
+Netherlands;April;133.47;174;130.37
+Netherlands;May;137.92;153;110.93
+Netherlands;June;133.47;131;98.15
+Netherlands;July;137.92;118;85.56
+Netherlands;August;137.92;122;88.46
+Netherlands;September;133.47;98;73.42
+Netherlands;October;137.92;95;68.88
+Netherlands;November;133.47;95;71.18
+Netherlands;December;137.92;84;60.90
+Nigeria;January;45.58;67;146.99
+Nigeria;February;41.53;29;69.83
+Nigeria;March;45.58;33;72.40
+Nigeria;April;44.11;44;99.75
+Nigeria;May;45.58;59;129.44
+Nigeria;June;44.11;46;104.28
+Nigeria;July;45.58;33;72.40
+Nigeria;August;45.58;47;103.12
+Nigeria;September;44.11;32;72.55
+Nigeria;October;45.58;56;122.86
+Nigeria;November;44.11;43;97.48
+Nigeria;December;45.58;48;105.31
+Norway;January;48.38;56;115.75
+Norway;February;44.09;58;131.55
+Norway;March;48.38;48;99.21
+Norway;April;46.82;56;119.61
+Norway;May;48.38;57;117.82
+Norway;June;46.82;42;89.71
+Norway;July;48.38;55;113.68
+Norway;August;48.38;55;113.68
+Norway;September;46.82;42;89.71
+Norway;October;48.38;42;86.81
+Norway;November;46.82;24;51.26
+Norway;December;48.38;35;72.34
+Poland;January;57.80;89;153.98
+Poland;February;52.67;83;157.58
+Poland;March;57.80;53;91.70
+Poland;April;55.93;66;118.00
+Poland;May;57.80;67;115.92
+Poland;June;55.93;64;114.43
+Poland;July;57.80;41;70.93
+Poland;August;57.80;52;89.97
+Poland;September;55.93;53;94.76
+Poland;October;57.80;40;69.20
+Poland;November;55.93;34;60.79
+Poland;December;57.80;39;67.47
+Portugal;January;109.91;147;133.75
+Portugal;February;100.16;127;126.80
+Portugal;March;109.91;150;136.48
+Portugal;April;106.37;122;114.69
+Portugal;May;109.91;132;120.10
+Portugal;June;106.37;101;94.95
+Portugal;July;109.91;84;76.43
+Portugal;August;109.91;116;105.54
+Portugal;September;106.37;91;85.55
+Portugal;October;109.91;72;65.51
+Portugal;November;106.37;82;77.09
+Portugal;December;109.91;71;64.60
+Romania;January;52.71;68;129.01
+Romania;February;48.03;64;133.25
+Romania;March;52.71;59;111.93
+Romania;April;51.01;67;131.35
+Romania;May;52.71;60;113.83
+Romania;June;51.01;48;94.10
+Romania;July;52.71;52;98.65
+Romania;August;52.71;40;75.89
+Romania;September;51.01;51;99.98
+Romania;October;52.71;49;92.96
+Romania;November;51.01;30;58.81
+Romania;December;52.71;33;62.61
+Russia;January;139.45;229;164.22
+Russia;February;127.08;177;139.28
+Russia;March;139.45;178;127.64
+Russia;April;134.95;155;114.86
+Russia;May;139.45;152;109.00
+Russia;June;134.95;152;112.63
+Russia;July;139.45;126;90.35
+Russia;August;139.45;133;95.37
+Russia;September;134.95;94;69.66
+Russia;October;139.45;88;63.11
+Russia;November;134.95;79;58.54
+Russia;December;139.45;80;57.37
+Saudi Arabia;January;46.51;66;141.90
+Saudi Arabia;February;42.38;47;110.90
+Saudi Arabia;March;46.51;56;120.40
+Saudi Arabia;April;45.01;61;135.53
+Saudi Arabia;May;46.51;58;124.70
+Saudi Arabia;June;45.01;35;77.76
+Saudi Arabia;July;46.51;41;88.15
+Saudi Arabia;August;46.51;43;92.45
+Saudi Arabia;September;45.01;38;84.43
+Saudi Arabia;October;46.51;35;75.25
+Saudi Arabia;November;45.01;29;64.43
+Saudi Arabia;December;46.51;39;83.85
+Scotland;January;90.05;107;118.82
+Scotland;February;82.06;109;132.83
+Scotland;March;90.05;136;151.03
+Scotland;April;87.15;93;106.71
+Scotland;May;90.05;77;85.51
+Scotland;June;87.15;87;99.83
+Scotland;July;90.05;82;91.06
+Scotland;August;90.05;83;92.17
+Scotland;September;87.15;92;105.57
+Scotland;October;90.05;68;75.51
+Scotland;November;87.15;65;74.58
+Scotland;December;90.05;62;68.85
+Serbia;January;80.46;103;128.01
+Serbia;February;73.32;103;140.48
+Serbia;March;80.46;87;108.13
+Serbia;April;77.86;90;115.59
+Serbia;May;80.46;72;89.49
+Serbia;June;77.86;69;88.62
+Serbia;July;80.46;79;98.19
+Serbia;August;80.46;93;115.59
+Serbia;September;77.86;71;91.19
+Serbia;October;80.46;63;78.30
+Serbia;November;77.86;57;73.21
+Serbia;December;80.46;61;75.81
+Spain;January;194.19;279;143.67
+Spain;February;176.96;264;149.19
+Spain;March;194.19;257;132.34
+Spain;April;187.93;237;126.11
+Spain;May;194.19;216;111.23
+Spain;June;187.93;177;94.18
+Spain;July;194.19;181;93.21
+Spain;August;194.19;174;89.60
+Spain;September;187.93;151;80.35
+Spain;October;194.19;127;65.40
+Spain;November;187.93;118;62.79
+Spain;December;194.19;107;55.10
+Sweden;January;65.95;80;121.30
+Sweden;February;60.10;86;143.09
+Sweden;March;65.95;76;115.24
+Sweden;April;63.82;84;131.62
+Sweden;May;65.95;72;109.17
+Sweden;June;63.82;63;98.72
+Sweden;July;65.95;66;100.08
+Sweden;August;65.95;67;101.59
+Sweden;September;63.82;66;103.42
+Sweden;October;65.95;47;71.27
+Sweden;November;63.82;29;45.44
+Sweden;December;65.95;41;62.17
+Turkey;January;117.80;276;234.30
+Turkey;February;107.35;156;145.32
+Turkey;March;117.80;147;124.79
+Turkey;April;114.00;120;105.26
+Turkey;May;117.80;105;89.13
+Turkey;June;114.00;99;86.84
+Turkey;July;117.80;94;79.80
+Turkey;August;117.80;100;84.89
+Turkey;September;114.00;103;90.35
+Turkey;October;117.80;86;73.01
+Turkey;November;114.00;56;49.12
+Turkey;December;117.80;46;39.05
+Türkiye;January;76.98;166;215.64
+Türkiye;February;70.15;74;105.49
+Türkiye;March;76.98;92;119.51
+Türkiye;April;74.50;85;114.09
+Türkiye;May;76.98;82;106.52
+Türkiye;June;74.50;82;110.07
+Türkiye;July;76.98;80;103.92
+Türkiye;August;76.98;72;93.53
+Türkiye;September;74.50;44;59.06
+Türkiye;October;76.98;51;66.25
+Türkiye;November;74.50;52;69.80
+Türkiye;December;76.98;27;35.07
+Ukraine;January;145.90;232;159.01
+Ukraine;February;132.95;170;127.87
+Ukraine;March;145.90;179;122.69
+Ukraine;April;141.19;171;121.11
+Ukraine;May;145.90;163;111.72
+Ukraine;June;141.19;163;115.45
+Ukraine;July;145.90;144;98.70
+Ukraine;August;145.90;139;95.27
+Ukraine;September;141.19;106;75.08
+Ukraine;October;145.90;105;71.97
+Ukraine;November;141.19;87;61.62
+Ukraine;December;145.90;60;41.12
+United States;January;52.96;57;107.63
+United States;February;48.26;68;140.90
+United States;March;52.96;63;118.96
+United States;April;51.25;64;124.88
+United States;May;52.96;52;98.19
+United States;June;51.25;45;87.80
+United States;July;52.96;53;100.08
+United States;August;52.96;49;92.52
+United States;September;51.25;42;81.95
+United States;October;52.96;41;77.42
+United States;November;51.25;51;99.51
+United States;December;52.96;39;73.64

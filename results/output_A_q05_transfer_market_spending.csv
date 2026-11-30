@@ -1,0 +1,728 @@
+﻿competition_id;club_name;transfer_season;total_spent;n_transfers;n_players;ranking_spending
+ARG1;Club Atlético River Plate;06/07;3800000.00;1;1;1
+ARG1;Club Atlético Vélez Sársfield;08/09;1920000.00;1;1;1
+ARG1;Club Atlético San Lorenzo de Almagro;08/09;1550000.00;1;1;2
+ARG1;Club Atlético Boca Juniors;10/11;1500000.00;1;1;1
+ARG1;Racing Club Asociación Civil de Avellaneda;10/11;1300000.00;1;1;2
+ARG1;CD Godoy Cruz Antonio Tomba;10/11;820000.00;1;1;3
+ARG1;Racing Club Asociación Civil de Avellaneda;11/12;2500000.00;1;1;1
+ARG1;Club Estudiantes de La Plata;11/12;90000.00;1;1;2
+ARG1;Club Atlético Newell’s Old Boys;12/13;1160000.00;1;1;1
+ARG1;Club Atlético Boca Juniors;12/13;1140000.00;1;1;2
+ARG1;Club Atlético River Plate;12/13;695000.00;1;1;3
+ARG1;Club Atlético River Plate;13/14;4800000.00;1;1;1
+ARG1;Club Atlético Independiente de Avellaneda;13/14;340000.00;1;1;2
+ARG1;Club Atlético Huracán;13/14;130000.00;1;1;3
+ARG1;Club Atlético River Plate;14/15;4000000.00;1;1;1
+ARG1;Club Atlético Independiente de Avellaneda;14/15;3780000.00;2;2;2
+ARG1;Racing Club Asociación Civil de Avellaneda;14/15;2845000.00;2;2;3
+ARG1;Club Atlético River Plate;15/16;6650000.00;3;3;1
+ARG1;Club Atlético San Lorenzo de Almagro;15/16;4300000.00;3;3;2
+ARG1;Club Atlético Independiente de Avellaneda;15/16;3100000.00;2;2;3
+ARG1;Club Atlético Boca Juniors;16/17;6850000.00;4;4;1
+ARG1;Club Atlético Independiente de Avellaneda;16/17;3320000.00;3;3;2
+ARG1;Club Atlético Talleres;16/17;3190000.00;4;4;3
+ARG1;Club Atlético River Plate;17/18;27000000.00;6;6;1
+ARG1;Racing Club Asociación Civil de Avellaneda;17/18;6590000.00;6;6;2
+ARG1;Club Atlético Boca Juniors;17/18;4950000.00;3;3;3
+ARG1;Club Atlético Boca Juniors;18/19;21170000.00;5;5;1
+ARG1;Racing Club Asociación Civil de Avellaneda;18/19;7900000.00;5;5;2
+ARG1;Club Atlético Huracán;18/19;5330000.00;3;3;3
+ARG1;Club Atlético Boca Juniors;19/20;15930000.00;4;4;1
+ARG1;Club Atlético Independiente de Avellaneda;19/20;9300000.00;3;3;2
+ARG1;Club Atlético San Lorenzo de Almagro;19/20;8844000.00;6;6;3
+ARG1;Club Atlético River Plate;20/21;5510000.00;3;3;1
+ARG1;Club Atlético Talleres;20/21;4050000.00;2;2;2
+ARG1;Club Estudiantes de La Plata;20/21;2080000.00;1;1;3
+ARG1;Club Atlético Boca Juniors;21/22;14016000.00;8;8;1
+ARG1;Racing Club Asociación Civil de Avellaneda;21/22;6954000.00;6;6;2
+ARG1;Club Atlético River Plate;21/22;5650000.00;3;3;3
+ARG1;Racing Club Asociación Civil de Avellaneda;22/23;12051000.00;4;4;1
+ARG1;Club Atlético River Plate;22/23;11080000.00;5;5;2
+ARG1;Club Atlético Talleres;22/23;5200000.00;5;5;3
+ARG1;Club Atlético River Plate;23/24;34352000.00;8;8;1
+ARG1;Club Atlético Boca Juniors;23/24;12180000.00;5;5;2
+ARG1;Club Estudiantes de La Plata;23/24;11019000.00;7;7;3
+ARG1;Club Atlético River Plate;24/25;52850000.00;11;11;1
+ARG1;Club Atlético Boca Juniors;24/25;42630000.00;12;12;2
+ARG1;Club Estudiantes de La Plata;24/25;24895000.00;6;6;3
+ARG1;Club Atlético River Plate;25/26;33920000.00;7;7;1
+ARG1;Club Atlético Boca Juniors;25/26;13270000.00;5;5;2
+ARG1;Racing Club Asociación Civil de Avellaneda;25/26;11418000.00;7;7;3
+BE1;Standard Liège;06/07;600000.00;1;1;1
+BE1;Royal Charleroi Sporting Club;06/07;100000.00;1;1;2
+BE1;Standard Liège;08/09;150000.00;1;1;1
+BE1;RSC Anderlecht;09/10;1200000.00;1;1;1
+BE1;Standard Liège;09/10;350000.00;1;1;2
+BE1;Club Brugge KV;09/10;200000.00;1;1;3
+BE1;KAS Eupen;10/11;80000.00;1;1;1
+BE1;Club Brugge KV;11/12;1700000.00;2;2;1
+BE1;RSC Anderlecht;11/12;1500000.00;1;1;2
+BE1;Zulte Waregem;11/12;1100000.00;1;1;3
+BE1;Club Brugge KV;12/13;3500000.00;1;1;1
+BE1;KRC Genk;12/13;2300000.00;2;2;2
+BE1;RSC Anderlecht;12/13;1750000.00;1;1;3
+BE1;RSC Anderlecht;13/14;6500000.00;2;2;1
+BE1;KAA Gent;13/14;1310000.00;2;2;2
+BE1;KV Mechelen;13/14;300000.00;1;1;3
+BE1;Standard Liège;14/15;6500000.00;3;3;1
+BE1;KRC Genk;14/15;4180000.00;4;4;2
+BE1;KAA Gent;14/15;3300000.00;4;4;3
+BE1;Club Brugge KV;15/16;11900000.00;7;7;1
+BE1;KRC Genk;15/16;4700000.00;3;3;2
+BE1;Standard Liège;15/16;2500000.00;1;1;3
+BE1;RSC Anderlecht;16/17;23400000.00;6;6;1
+BE1;Standard Liège;16/17;11350000.00;8;8;2
+BE1;Club Brugge KV;16/17;7000000.00;4;4;3
+BE1;RSC Anderlecht;17/18;15450000.00;5;5;1
+BE1;Club Brugge KV;17/18;13969000.00;9;9;2
+BE1;KAA Gent;17/18;12150000.00;6;6;3
+BE1;Club Brugge KV;18/19;14800000.00;7;7;1
+BE1;KRC Genk;18/19;14000000.00;6;6;2
+BE1;RSC Anderlecht;18/19;8650000.00;4;4;3
+BE1;KRC Genk;19/20;37900000.00;9;9;1
+BE1;Club Brugge KV;19/20;33610000.00;8;8;2
+BE1;RSC Anderlecht;19/20;20830000.00;5;5;3
+BE1;KRC Genk;20/21;23120000.00;6;6;1
+BE1;KAA Gent;20/21;18550000.00;8;8;2
+BE1;Cercle Brugge;20/21;5600000.00;4;4;3
+BE1;Club Brugge KV;21/22;56730000.00;11;11;1
+BE1;Royal Antwerp FC;21/22;30370000.00;12;12;2
+BE1;RSC Anderlecht;21/22;12000000.00;4;4;3
+BE1;Club Brugge KV;22/23;46650000.00;6;6;1
+BE1;KRC Genk;22/23;25700000.00;6;6;2
+BE1;Royal Antwerp FC;22/23;22520000.00;7;7;3
+BE1;RWD Molenbeek;23/24;28950000.00;6;6;1
+BE1;Club Brugge KV;23/24;27250000.00;4;4;2
+BE1;RSC Anderlecht;23/24;23800000.00;7;7;3
+BE1;Club Brugge KV;24/25;31050000.00;7;7;1
+BE1;Union Saint-Gilloise;24/25;19000000.00;8;8;2
+BE1;KAA Gent;24/25;17570000.00;10;10;3
+BE1;Club Brugge KV;25/26;44500000.00;6;6;1
+BE1;Union Saint-Gilloise;25/26;21550000.00;10;10;2
+BE1;RSC Anderlecht;25/26;20200000.00;7;7;3
+BE1;KRC Genk;26/27;5500000.00;1;1;1
+BE1;Union Saint-Gilloise;26/27;5400000.00;2;2;2
+BE1;Oud-Heverlee Leuven;26/27;2000000.00;1;1;3
+BRA1;Fluminense Football Club;06/07;2000000.00;1;1;1
+BRA1;Grêmio Foot-Ball Porto Alegrense;08/09;450000.00;1;1;1
+BRA1;Santos Futebol Clube;10/11;900000.00;1;1;1
+BRA1;Coritiba Foot Ball Club;10/11;650000.00;1;1;2
+BRA1;Sport Club Corinthians Paulista;10/11;220000.00;1;1;3
+BRA1;São Paulo Futebol Clube;11/12;2000000.00;1;1;1
+BRA1;São Paulo Futebol Clube;12/13;12000000.00;2;2;1
+BRA1;Sport Club Corinthians Paulista;12/13;6350000.00;2;2;2
+BRA1;Grêmio Foot-Ball Porto Alegrense;12/13;4015000.00;2;2;3
+BRA1;Sport Club Corinthians Paulista;13/14;2660000.00;2;2;1
+BRA1;Clube de Regatas do Flamengo;13/14;1000000.00;1;1;2
+BRA1;Grêmio Foot-Ball Porto Alegrense;13/14;100000.00;1;1;3
+BRA1;Sport Club Internacional;14/15;8000000.00;1;1;1
+BRA1;Cruzeiro Esporte Clube;14/15;5740000.00;3;3;2
+BRA1;Sociedade Esportiva Palmeiras;14/15;3000000.00;1;1;3
+BRA1;Sport Club Corinthians Paulista;15/16;8090000.00;3;3;1
+BRA1;Sociedade Esportiva Palmeiras;15/16;7950000.00;4;4;2
+BRA1;Clube de Regatas do Flamengo;15/16;6442000.00;4;4;3
+BRA1;Sociedade Esportiva Palmeiras;16/17;12250000.00;6;6;1
+BRA1;Clube de Regatas do Flamengo;16/17;6950000.00;2;2;2
+BRA1;São Paulo Futebol Clube;16/17;5750000.00;1;1;3
+BRA1;São Paulo Futebol Clube;17/18;4020000.00;3;3;1
+BRA1;Cruzeiro Esporte Clube;17/18;4000000.00;2;2;2
+BRA1;Sport Club Corinthians Paulista;17/18;1750000.00;2;2;3
+BRA1;Clube de Regatas do Flamengo;18/19;32500000.00;3;3;1
+BRA1;Sociedade Esportiva Palmeiras;18/19;19300000.00;6;6;2
+BRA1;Clube Atlético Mineiro;18/19;11450000.00;4;4;3
+BRA1;Clube de Regatas do Flamengo;19/20;39200000.00;4;4;1
+BRA1;Sociedade Esportiva Palmeiras;19/20;22360000.00;4;4;2
+BRA1;Red Bull Bragantino;19/20;16000000.00;6;6;3
+BRA1;Clube Atlético Mineiro;20/21;19460000.00;9;9;1
+BRA1;Clube de Regatas do Flamengo;20/21;14000000.00;1;1;2
+BRA1;Red Bull Bragantino;20/21;9320000.00;4;4;3
+BRA1;Red Bull Bragantino;21/22;23850000.00;9;9;1
+BRA1;S. A. F. Botafogo;21/22;12000000.00;8;8;2
+BRA1;Clube Atlético Paranaense;21/22;11750000.00;4;4;3
+BRA1;Clube de Regatas do Flamengo;22/23;41300000.00;4;4;1
+BRA1;Sociedade Esportiva Palmeiras;22/23;25280000.00;5;5;2
+BRA1;Club de Regatas Vasco da Gama;22/23;19390000.00;9;9;3
+BRA1;Clube de Regatas do Flamengo;23/24;47530000.00;7;7;1
+BRA1;S. A. F. Botafogo;23/24;25979000.00;9;9;2
+BRA1;Club de Regatas Vasco da Gama;23/24;23930000.00;8;8;3
+BRA1;Sociedade Esportiva Palmeiras;24/25;90050000.00;8;8;1
+BRA1;S. A. F. Botafogo;24/25;89990000.00;10;10;2
+BRA1;Cruzeiro Esporte Clube;24/25;46950000.00;12;12;3
+BRA1;Clube de Regatas do Flamengo;25/26;97200000.00;6;6;1
+BRA1;Sociedade Esportiva Palmeiras;25/26;74920000.00;9;9;2
+BRA1;S. A. F. Botafogo;25/26;52000000.00;6;6;3
+BRA1;Cruzeiro Esporte Clube;26/27;6000000.00;1;1;1
+BRA1;Sociedade Esportiva Palmeiras;26/27;3400000.00;1;1;2
+COL1;Deportivo Pereira;08/09;450000.00;1;1;1
+COL1;Once Caldas;09/10;600000.00;1;1;1
+COL1;Millonarios FC;14/15;250000.00;1;1;1
+COL1;Millonarios FC;16/17;227000.00;1;1;1
+COL1;Junior FC;17/18;5830000.00;2;2;1
+COL1;Millonarios FC;17/18;765000.00;1;1;2
+COL1;Deportivo Cali;18/19;385000.00;1;1;1
+COL1;Deportivo Cali;19/20;1700000.00;2;2;1
+COL1;CD América de Cali;19/20;1250000.00;1;1;2
+COL1;Millonarios FC;19/20;600000.00;1;1;3
+COL1;Deportes Tolima;20/21;900000.00;1;1;1
+COL1;Millonarios FC;21/22;1450000.00;2;2;1
+COL1;Atlético Nacional;21/22;1250000.00;1;1;2
+COL1;Alianza FC;21/22;45000.00;1;1;3
+COL1;CD América de Cali;22/23;300000.00;1;1;1
+COL1;Junior FC;23/24;1290000.00;1;1;1
+COL1;CD América de Cali;23/24;319000.00;1;1;2
+COL1;CD América de Cali;24/25;2800000.00;2;2;1
+COL1;Atlético Nacional;24/25;1400000.00;1;1;2
+COL1;Junior FC;24/25;1216000.00;2;2;3
+COL1;Atlético Nacional;25/26;6410000.00;5;5;1
+COL1;Junior FC;25/26;1784000.00;3;3;2
+COL1;CD América de Cali;25/26;1625000.00;2;2;3
+COL1;Deportivo Cali;26/27;300000.00;1;1;1
+ES1;Villarreal CF;02/03;750000.00;1;1;1
+ES1;Real Madrid;05/06;27000000.00;1;1;1
+ES1;RCD Mallorca;06/07;2500000.00;1;1;1
+ES1;Real Sociedad;06/07;1200000.00;1;1;2
+ES1;Sevilla FC;06/07;800000.00;1;1;3
+ES1;Real Madrid;07/08;30000000.00;1;1;1
+ES1;Valencia CF;07/08;18000000.00;1;1;2
+ES1;Atlético de Madrid;07/08;13000000.00;1;1;3
+ES1;RCD Espanyol Barcelona;08/09;1200000.00;1;1;1
+ES1;Real Madrid;09/10;149000000.00;4;4;1
+ES1;FC Barcelona;09/10;25000000.00;1;1;2
+ES1;Sevilla FC;09/10;15000000.00;1;1;3
+ES1;Real Madrid;10/11;39000000.00;2;2;1
+ES1;Málaga CF;10/11;3500000.00;1;1;2
+ES1;Sevilla FC;10/11;2500000.00;1;1;3
+ES1;Atlético de Madrid;11/12;53500000.00;2;2;1
+ES1;Málaga CF;11/12;29000000.00;2;2;2
+ES1;FC Barcelona;11/12;26000000.00;1;1;3
+ES1;Real Madrid;12/13;35000000.00;1;1;1
+ES1;Valencia CF;12/13;10000000.00;2;2;2
+ES1;Granada CF;12/13;8750000.00;3;3;3
+ES1;FC Barcelona;13/14;88000000.00;1;1;1
+ES1;Real Madrid;13/14;42500000.00;3;3;2
+ES1;Atlético de Madrid;13/14;24995000.00;4;4;3
+ES1;FC Barcelona;14/15;123720000.00;4;4;1
+ES1;Real Madrid;14/15;123000000.00;4;4;2
+ES1;Atlético de Madrid;14/15;91350000.00;5;5;3
+ES1;Real Madrid;15/16;94400000.00;6;6;1
+ES1;Valencia CF;15/16;79500000.00;5;5;2
+ES1;Atlético de Madrid;15/16;58000000.00;5;5;3
+ES1;FC Barcelona;16/17;94750000.00;5;5;1
+ES1;Sevilla FC;16/17;64700000.00;8;8;2
+ES1;Atlético de Madrid;16/17;39800000.00;3;3;3
+ES1;FC Barcelona;17/18;348100000.00;6;6;1
+ES1;Sevilla FC;17/18;55000000.00;4;4;2
+ES1;Real Madrid;17/18;40500000.00;2;2;3
+ES1;Real Madrid;18/19;164750000.00;8;8;1
+ES1;FC Barcelona;18/19;138900000.00;6;6;2
+ES1;Atlético de Madrid;18/19;135500000.00;7;7;3
+ES1;FC Barcelona;19/20;304000000.00;8;8;1
+ES1;Atlético de Madrid;19/20;246850000.00;7;7;2
+ES1;Real Madrid;19/20;238500000.00;6;6;3
+ES1;FC Barcelona;20/21;111940000.00;3;3;1
+ES1;Atlético de Madrid;20/21;90500000.00;5;5;2
+ES1;Sevilla FC;20/21;72350000.00;7;7;3
+ES1;Atlético de Madrid;21/22;75700000.00;4;4;1
+ES1;FC Barcelona;21/22;69000000.00;2;2;2
+ES1;Villarreal CF;21/22;54500000.00;4;4;3
+ES1;FC Barcelona;22/23;159000000.00;4;4;1
+ES1;Real Madrid;22/23;80000000.00;1;1;2
+ES1;Real Sociedad;22/23;53500000.00;4;4;3
+ES1;Real Madrid;23/24;160000000.00;3;3;1
+ES1;Atlético de Madrid;23/24;56500000.00;6;6;2
+ES1;UD Almería;23/24;54250000.00;7;7;3
+ES1;Atlético de Madrid;24/25;183500000.00;4;4;1
+ES1;Villarreal CF;24/25;68000000.00;6;6;2
+ES1;FC Barcelona;24/25;66500000.00;2;2;3
+ES1;Atlético de Madrid;25/26;229000000.00;12;12;1
+ES1;Real Madrid;25/26;167500000.00;4;4;2
+ES1;Villarreal CF;25/26;104500000.00;8;8;3
+ES1;FC Barcelona;26/27;80000000.00;1;1;1
+ES1;Getafe CF;26/27;11500000.00;3;3;2
+ES1;Sevilla FC;26/27;6000000.00;1;1;3
+FR1;FC Nantes;06/07;1000000.00;1;1;1
+FR1;Olympique Marseille;06/07;800000.00;1;1;2
+FR1;FC Toulouse;07/08;4500000.00;1;1;1
+FR1;AJ Auxerre;07/08;800000.00;1;1;2
+FR1;Olympique Lyon;08/09;16000000.00;2;2;1
+FR1;FC Lorient;08/09;3000000.00;1;1;2
+FR1;Olympique Marseille;08/09;2500000.00;1;1;3
+FR1;Olympique Lyon;09/10;11500000.00;2;2;1
+FR1;FC Nantes;09/10;500000.00;1;1;2
+FR1;Olympique Marseille;10/11;22000000.00;2;2;1
+FR1;SM Caen;10/11;3000000.00;1;1;2
+FR1;Montpellier HSC;10/11;2000000.00;1;1;3
+FR1;Paris Saint-Germain;11/12;14900000.00;2;2;1
+FR1;AS Saint-Étienne;11/12;3800000.00;2;2;2
+FR1;Olympique Marseille;11/12;3500000.00;1;1;3
+FR1;Paris Saint-Germain;12/13;82000000.00;2;2;1
+FR1;AS Monaco;12/13;13250000.00;2;2;2
+FR1;LOSC Lille;12/13;12500000.00;5;5;3
+FR1;AS Monaco;13/14;142000000.00;6;6;1
+FR1;Paris Saint-Germain;13/14;110900000.00;3;3;2
+FR1;Olympique Marseille;13/14;27500000.00;4;4;3
+FR1;AS Monaco;14/15;26750000.00;3;3;1
+FR1;Olympique Marseille;14/15;11000000.00;2;2;2
+FR1;LOSC Lille;14/15;6000000.00;2;2;3
+FR1;Paris Saint-Germain;15/16;116100000.00;5;5;1
+FR1;AS Monaco;15/16;56000000.00;7;7;2
+FR1;Olympique Lyon;15/16;22500000.00;4;4;3
+FR1;Paris Saint-Germain;16/17;46000000.00;3;3;1
+FR1;AS Monaco;16/17;42000000.00;4;4;2
+FR1;Olympique Lyon;16/17;28600000.00;3;3;3
+FR1;Paris Saint-Germain;17/18;238000000.00;2;2;1
+FR1;AS Monaco;17/18;97400000.00;6;6;2
+FR1;LOSC Lille;17/18;61000000.00;7;7;3
+FR1;Paris Saint-Germain;18/19;262000000.00;4;4;1
+FR1;AS Monaco;18/19;117200000.00;9;9;2
+FR1;Olympique Marseille;18/19;66000000.00;4;4;3
+FR1;AS Monaco;19/20;193000000.00;12;12;1
+FR1;Olympique Lyon;19/20;122000000.00;8;8;2
+FR1;LOSC Lille;19/20;99400000.00;10;10;3
+FR1;Stade Rennais FC;20/21;67000000.00;5;5;1
+FR1;Paris Saint-Germain;20/21;56000000.00;2;2;2
+FR1;AS Monaco;20/21;51200000.00;5;5;3
+FR1;Paris Saint-Germain;21/22;84000000.00;2;2;1
+FR1;Stade Rennais FC;21/22;81740000.00;7;7;2
+FR1;OGC Nice;21/22;63000000.00;7;7;3
+FR1;Paris Saint-Germain;22/23;147000000.00;6;6;1
+FR1;Olympique Marseille;22/23;119550000.00;10;10;2
+FR1;Stade Rennais FC;22/23;82500000.00;5;5;3
+FR1;Paris Saint-Germain;23/24;454500000.00;11;11;1
+FR1;Olympique Marseille;23/24;99600000.00;11;11;2
+FR1;Stade Rennais FC;23/24;84400000.00;7;7;3
+FR1;Paris Saint-Germain;24/25;255920000.00;5;5;1
+FR1;Stade Rennais FC;24/25;151220000.00;17;17;2
+FR1;Olympique Lyon;24/25;144290000.00;10;10;3
+FR1;RC Strasbourg Alsace;25/26;118500000.00;12;12;1
+FR1;Paris Saint-Germain;25/26;111200000.00;3;3;2
+FR1;Olympique Marseille;25/26;98950000.00;9;9;3
+FR1;Olympique Marseille;26/27;39900000.00;3;3;1
+FR1;AJ Auxerre;26/27;5000000.00;1;1;2
+FR1;Olympique Lyon;26/27;4100000.00;1;1;3
+GB1;Manchester United;03/04;19000000.00;1;1;1
+GB1;Newcastle United;04/05;7400000.00;1;1;1
+GB1;Liverpool FC;04/05;1400000.00;1;1;2
+GB1;Fulham FC;04/05;50000.00;1;1;3
+GB1;Liverpool FC;05/06;9800000.00;1;1;1
+GB1;Arsenal FC;05/06;500000.00;1;1;2
+GB1;Everton FC;05/06;375000.00;1;1;3
+GB1;Aston Villa;06/07;13200000.00;1;1;1
+GB1;Manchester City;06/07;900000.00;1;1;2
+GB1;Manchester United;07/08;25500000.00;1;1;1
+GB1;Sunderland AFC;07/08;10820000.00;1;1;2
+GB1;Fulham FC;07/08;5900000.00;1;1;3
+GB1;Tottenham Hotspur;08/09;22500000.00;1;1;1
+GB1;Aston Villa;08/09;15000000.00;1;1;2
+GB1;Manchester United;08/09;7250000.00;2;2;3
+GB1;Wigan Athletic;09/10;8100000.00;2;2;1
+GB1;Tottenham Hotspur;09/10;5900000.00;1;1;2
+GB1;Stoke City;09/10;3750000.00;1;1;3
+GB1;Manchester City;10/11;101000000.00;4;4;1
+GB1;Liverpool FC;10/11;31250000.00;3;3;2
+GB1;Manchester United;10/11;16800000.00;2;2;3
+GB1;Chelsea FC;11/12;70750000.00;6;6;1
+GB1;Manchester United;11/12;43000000.00;2;2;2
+GB1;Liverpool FC;11/12;30125000.00;3;3;3
+GB1;Arsenal FC;12/13;46000000.00;3;3;1
+GB1;Tottenham Hotspur;12/13;36850000.00;4;4;2
+GB1;Manchester United;12/13;33250000.00;3;3;3
+GB1;Chelsea FC;13/14;105350000.00;7;7;1
+GB1;Tottenham Hotspur;13/14;72800000.00;5;5;2
+GB1;Manchester City;13/14;71000000.00;3;3;3
+GB1;Manchester United;14/15;187750000.00;6;6;1
+GB1;Liverpool FC;14/15;143930000.00;7;7;2
+GB1;Arsenal FC;14/15;101730000.00;5;5;3
+GB1;Manchester City;15/16;189770000.00;7;7;1
+GB1;Manchester United;15/16;147000000.00;4;4;2
+GB1;Newcastle United;15/16;100910000.00;7;7;3
+GB1;Manchester City;16/17;198250000.00;10;10;1
+GB1;Manchester United;16/17;185000000.00;3;3;2
+GB1;Chelsea FC;16/17;97800000.00;3;3;3
+GB1;Manchester City;17/18;313700000.00;9;9;1
+GB1;Chelsea FC;17/18;222600000.00;8;8;2
+GB1;Manchester United;17/18;198400000.00;4;4;3
+GB1;Chelsea FC;18/19;201000000.00;3;3;1
+GB1;Liverpool FC;18/19;192200000.00;4;4;2
+GB1;Leicester City;18/19;114600000.00;7;7;3
+GB1;Manchester United;19/20;224800000.00;4;4;1
+GB1;Manchester City;19/20;169820000.00;7;7;2
+GB1;Arsenal FC;19/20;144100000.00;4;4;3
+GB1;Chelsea FC;20/21;267200000.00;5;5;1
+GB1;Manchester City;20/21;167400000.00;6;6;2
+GB1;Tottenham Hotspur;20/21;107500000.00;5;5;3
+GB1;Arsenal FC;21/22;167400000.00;7;7;1
+GB1;Manchester United;21/22;142000000.00;3;3;2
+GB1;Manchester City;21/22;138900000.00;2;2;3
+GB1;Chelsea FC;22/23;616250000.00;15;15;1
+GB1;Manchester United;22/23;238020000.00;4;4;2
+GB1;West Ham United;22/23;196600000.00;9;9;3
+GB1;Chelsea FC;23/24;464100000.00;11;11;1
+GB1;Tottenham Hotspur;23/24;275100000.00;9;9;2
+GB1;Manchester City;23/24;259600000.00;5;5;3
+GB1;Brighton & Hove Albion;24/25;281450000.00;11;11;1
+GB1;Chelsea FC;24/25;276000000.00;11;11;2
+GB1;Manchester United;24/25;246300000.00;7;7;3
+GB1;Liverpool FC;25/26;481350000.00;6;6;1
+GB1;Chelsea FC;25/26;336850000.00;9;9;2
+GB1;Manchester City;25/26;301800000.00;9;9;3
+GB1;Liverpool FC;26/27;63600000.00;1;1;1
+GB1;Arsenal FC;26/27;52000000.00;1;1;2
+GB1;Chelsea FC;26/27;50700000.00;1;1;3
+IT1;Palermo FC;06/07;5000000.00;1;1;1
+IT1;Udinese Calcio;06/07;3000000.00;1;1;2
+IT1;Società Sportiva Lazio S.p.A.;07/08;3000000.00;1;1;1
+IT1;Udinese Calcio;07/08;1500000.00;2;2;2
+IT1;AC Milan;08/09;10000000.00;1;1;1
+IT1;ACF Fiorentina;08/09;8000000.00;1;1;2
+IT1;Palermo FC;08/09;4000000.00;1;1;3
+IT1;ACF Fiorentina;09/10;12300000.00;2;2;1
+IT1;Genoa CFC;09/10;8450000.00;3;3;2
+IT1;Cagliari Calcio;09/10;4500000.00;1;1;3
+IT1;Juventus FC;10/11;15500000.00;1;1;1
+IT1;Palermo FC;10/11;10100000.00;5;5;2
+IT1;Genoa CFC;10/11;9900000.00;3;3;3
+IT1;SSC Napoli;11/12;43500000.00;3;3;1
+IT1;Associazione Sportiva Roma;11/12;28000000.00;2;2;2
+IT1;AC Milan;11/12;20300000.00;1;1;3
+IT1;AC Milan;12/13;28450000.00;4;4;1
+IT1;Genoa CFC;12/13;17100000.00;5;5;2
+IT1;Palermo FC;12/13;13700000.00;2;2;3
+IT1;SSC Napoli;13/14;58950000.00;8;8;1
+IT1;Associazione Sportiva Roma;13/14;43290000.00;8;8;2
+IT1;ACF Fiorentina;13/14;27000000.00;3;3;3
+IT1;Juventus FC;14/15;35800000.00;6;6;1
+IT1;Associazione Sportiva Roma;14/15;21200000.00;2;2;2
+IT1;Udinese Calcio;14/15;20500000.00;6;6;3
+IT1;Juventus FC;15/16;96750000.00;6;6;1
+IT1;AC Milan;15/16;79780000.00;5;5;2
+IT1;Inter Milan;15/16;70000000.00;3;3;3
+IT1;Inter Milan;16/17;123530000.00;7;7;1
+IT1;Juventus FC;16/17;104200000.00;6;6;2
+IT1;SSC Napoli;16/17;90500000.00;5;5;3
+IT1;Inter Milan;17/18;119200000.00;4;4;1
+IT1;AC Milan;17/18;118300000.00;4;4;2
+IT1;Juventus FC;17/18;115900000.00;6;6;3
+IT1;Juventus FC;18/19;213700000.00;5;5;1
+IT1;AC Milan;18/19;151440000.00;5;5;2
+IT1;Associazione Sportiva Roma;18/19;121150000.00;8;8;3
+IT1;Juventus FC;19/20;235300000.00;6;6;1
+IT1;SSC Napoli;19/20;210150000.00;11;11;2
+IT1;Inter Milan;19/20;177500000.00;9;9;3
+IT1;Inter Milan;20/21;131250000.00;6;6;1
+IT1;Juventus FC;20/21;124800000.00;4;4;2
+IT1;SSC Napoli;20/21;78900000.00;1;1;3
+IT1;Juventus FC;21/22;136550000.00;6;6;1
+IT1;Associazione Sportiva Roma;21/22;130730000.00;7;7;2
+IT1;AC Milan;21/22;90080000.00;7;7;3
+IT1;Juventus FC;22/23;126100000.00;4;4;1
+IT1;Atalanta BC;22/23;112900000.00;6;6;2
+IT1;Udinese Calcio;22/23;71460000.00;10;10;3
+IT1;AC Milan;23/24;131180000.00;9;9;1
+IT1;SSC Napoli;23/24;119200000.00;9;9;2
+IT1;Bologna Football Club 1909;23/24;95490000.00;10;10;3
+IT1;Juventus FC;24/25;164300000.00;6;6;1
+IT1;SSC Napoli;24/25;152950000.00;7;7;2
+IT1;Associazione Sportiva Roma;24/25;141750000.00;11;11;3
+IT1;AC Milan;25/26;165000000.00;9;9;1
+IT1;Atalanta BC;25/26;144700000.00;9;9;2
+IT1;Juventus FC;25/26;133400000.00;7;7;3
+IT1;SSC Napoli;26/27;66500000.00;3;3;1
+IT1;Juventus FC;26/27;42750000.00;1;1;2
+IT1;Inter Milan;26/27;38000000.00;2;2;3
+L1;Bayern Munich;06/07;10000000.00;1;1;1
+L1;Hamburger SV;06/07;2500000.00;1;1;2
+L1;Bayern Munich;07/08;9000000.00;1;1;1
+L1;Bayer 04 Leverkusen;07/08;5200000.00;1;1;2
+L1;FC Schalke 04;07/08;5000000.00;1;1;3
+L1;Borussia Mönchengladbach;08/09;2500000.00;1;1;1
+L1;TSG 1899 Hoffenheim;08/09;1000000.00;1;1;2
+L1;1.FC Nuremberg;08/09;850000.00;1;1;3
+L1;1.FC Köln;09/10;10000000.00;1;1;1
+L1;Borussia Dortmund;09/10;4200000.00;1;1;2
+L1;FC Schalke 04;09/10;3000000.00;1;1;3
+L1;Bayern Munich;10/11;17000000.00;1;1;1
+L1;VfL Wolfsburg;10/11;14100000.00;2;2;2
+L1;SV Werder Bremen;10/11;6200000.00;1;1;3
+L1;Bayern Munich;11/12;43500000.00;2;2;1
+L1;VfL Wolfsburg;11/12;16000000.00;4;4;2
+L1;Bayer 04 Leverkusen;11/12;10800000.00;2;2;3
+L1;Borussia Mönchengladbach;12/13;20500000.00;2;2;1
+L1;Borussia Dortmund;12/13;19800000.00;2;2;2
+L1;VfL Wolfsburg;12/13;19500000.00;4;4;3
+L1;Bayern Munich;13/14;62000000.00;2;2;1
+L1;Borussia Dortmund;13/14;50400000.00;3;3;2
+L1;VfL Wolfsburg;13/14;38000000.00;2;2;3
+L1;Borussia Dortmund;14/15;58200000.00;5;5;1
+L1;Bayer 04 Leverkusen;14/15;29005000.00;4;4;2
+L1;Bayern Munich;14/15;13000000.00;2;2;3
+L1;Bayern Munich;15/16;52250000.00;3;3;1
+L1;Bayer 04 Leverkusen;15/16;40000000.00;4;4;2
+L1;Borussia Mönchengladbach;15/16;20000000.00;3;3;3
+L1;Borussia Dortmund;16/17;111100000.00;8;8;1
+L1;RB Leipzig;16/17;94950000.00;7;7;2
+L1;Bayern Munich;16/17;70000000.00;2;2;3
+L1;Borussia Dortmund;17/18;121090000.00;8;8;1
+L1;Bayern Munich;17/18;90500000.00;4;4;2
+L1;RB Leipzig;17/18;47000000.00;4;4;3
+L1;RB Leipzig;18/19;64630000.00;5;5;1
+L1;Borussia Dortmund;18/19;60500000.00;4;4;2
+L1;VfB Stuttgart;18/19;39760000.00;5;5;3
+L1;Bayern Munich;19/20;118000000.00;3;3;1
+L1;Hertha BSC;19/20;104000000.00;6;6;2
+L1;Borussia Dortmund;19/20;101000000.00;4;4;3
+L1;RB Leipzig;20/21;71000000.00;5;5;1
+L1;Bayern Munich;20/21;66000000.00;3;3;2
+L1;Borussia Dortmund;20/21;55150000.00;2;2;3
+L1;RB Leipzig;21/22;126220000.00;7;7;1
+L1;VfL Wolfsburg;21/22;76780000.00;8;8;2
+L1;Bayern Munich;21/22;57500000.00;2;2;3
+L1;Bayern Munich;22/23;146500000.00;5;5;1
+L1;Borussia Dortmund;22/23;99500000.00;6;6;2
+L1;RB Leipzig;22/23;58000000.00;3;3;3
+L1;RB Leipzig;23/24;187150000.00;8;8;1
+L1;Bayern Munich;23/24;180000000.00;4;4;2
+L1;Eintracht Frankfurt;23/24;83300000.00;14;14;3
+L1;Bayern Munich;24/25;149000000.00;6;6;1
+L1;RB Leipzig;24/25;116500000.00;7;7;2
+L1;VfB Stuttgart;24/25;92400000.00;11;11;3
+L1;Bayer 04 Leverkusen;25/26;198350000.00;14;14;1
+L1;RB Leipzig;25/26;158500000.00;11;11;2
+L1;Borussia Dortmund;25/26;99700000.00;6;6;3
+L1;SC Freiburg;26/27;29000000.00;3;3;1
+L1;TSG 1899 Hoffenheim;26/27;24700000.00;3;3;2
+L1;RB Leipzig;26/27;20000000.00;1;1;3
+MEX1;Club Necaxa;08/09;3500000.00;1;1;1
+MEX1;Santos Laguna;08/09;2500000.00;1;1;2
+MEX1;Club Tijuana;11/12;2500000.00;1;1;1
+MEX1;CF Pachuca;13/14;3280000.00;1;1;1
+MEX1;Tigres UANL;13/14;893000.00;1;1;2
+MEX1;CF Monterrey;14/15;10670000.00;3;3;1
+MEX1;CF América;14/15;9000000.00;1;1;2
+MEX1;Santos Laguna;14/15;6350000.00;2;2;3
+MEX1;Tigres UANL;15/16;12100000.00;2;2;1
+MEX1;Deportivo Guadalajara;15/16;5500000.00;1;1;2
+MEX1;Club León FC;15/16;5000000.00;1;1;3
+MEX1;Deportivo Guadalajara;16/17;21700000.00;3;3;1
+MEX1;Tigres UANL;16/17;14600000.00;3;3;2
+MEX1;CF Monterrey;16/17;3500000.00;1;1;3
+MEX1;CF América;17/18;11330000.00;2;2;1
+MEX1;Tigres UANL;17/18;11250000.00;3;3;2
+MEX1;CF Monterrey;17/18;8030000.00;2;2;3
+MEX1;CF Monterrey;18/19;34800000.00;4;4;1
+MEX1;CD Cruz Azul;18/19;26610000.00;6;6;2
+MEX1;CF Pachuca;18/19;10600000.00;1;1;3
+MEX1;Deportivo Guadalajara;19/20;27900000.00;4;4;1
+MEX1;CD Cruz Azul;19/20;20200000.00;5;5;2
+MEX1;UNAM Pumas;19/20;16150000.00;5;5;3
+MEX1;Club León FC;20/21;6500000.00;2;2;1
+MEX1;CF América;20/21;5230000.00;2;2;2
+MEX1;Club Tijuana;20/21;5200000.00;3;3;3
+MEX1;CF América;21/22;19600000.00;5;5;1
+MEX1;Tigres UANL;21/22;14110000.00;3;3;2
+MEX1;CF Monterrey;21/22;10340000.00;3;3;3
+MEX1;Tigres UANL;22/23;31300000.00;4;4;1
+MEX1;Deportivo Toluca;22/23;12550000.00;4;4;2
+MEX1;CF América;22/23;10850000.00;3;3;3
+MEX1;CD Cruz Azul;23/24;40440000.00;10;10;1
+MEX1;CF Monterrey;23/24;29600000.00;6;6;2
+MEX1;CF América;23/24;24020000.00;3;3;3
+MEX1;CD Cruz Azul;24/25;48790000.00;8;8;1
+MEX1;Deportivo Toluca;24/25;39110000.00;8;8;2
+MEX1;CF Monterrey;24/25;25020000.00;5;5;3
+MEX1;CF América;25/26;21600000.00;3;3;1
+MEX1;Deportivo Guadalajara;25/26;21500000.00;5;5;2
+MEX1;CD Cruz Azul;25/26;20050000.00;4;4;3
+MEX1;Querétaro FC;26/27;3500000.00;1;1;1
+MLS1;Portland Timbers;10/11;1820000.00;1;1;1
+MLS1;FC Dallas;15/16;1500000.00;1;1;1
+MLS1;New York City Football Club;15/16;475000.00;1;1;2
+MLS1;Atlanta United Football Club;16/17;13870000.00;3;3;1
+MLS1;Sporting Kansas City;16/17;1500000.00;1;1;2
+MLS1;Los Angeles Galaxy;16/17;1450000.00;1;1;3
+MLS1;Atlanta United Football Club;17/18;12280000.00;1;1;1
+MLS1;Los Angeles Galaxy;17/18;5000000.00;1;1;2
+MLS1;Los Angeles Football Club;17/18;3000000.00;1;1;3
+MLS1;Atlanta United Football Club;18/19;14500000.00;1;1;1
+MLS1;New York City Football Club;18/19;8425000.00;2;2;2
+MLS1;Los Angeles Football Club;18/19;7509000.00;3;3;3
+MLS1;Club Internacional de Fútbol Miami;19/20;27201000.00;6;6;1
+MLS1;Los Angeles Football Club;19/20;13150000.00;2;2;2
+MLS1;Sporting Kansas City;19/20;8640000.00;1;1;3
+MLS1;Atlanta United Football Club;20/21;16640000.00;4;4;1
+MLS1;Football Club Cincinnati;20/21;16305000.00;4;4;2
+MLS1;New York City Football Club;20/21;10180000.00;3;3;3
+MLS1;Atlanta United Football Club;21/22;26818000.00;4;4;1
+MLS1;Chicago Fire Soccer Club;21/22;18700000.00;4;4;2
+MLS1;Orlando City Soccer Club;21/22;14320000.00;4;4;3
+MLS1;Los Angeles Football Club;22/23;14823000.00;5;5;1
+MLS1;Portland Timbers;22/23;11230000.00;2;2;2
+MLS1;Columbus Crew;22/23;9914000.00;2;2;3
+MLS1;New York City Football Club;23/24;23494000.00;7;7;1
+MLS1;Club Internacional de Fútbol Miami;23/24;21450000.00;4;4;2
+MLS1;Los Angeles Galaxy;23/24;20355000.00;6;6;3
+MLS1;Atlanta United Football Club;24/25;42600000.00;3;3;1
+MLS1;Austin FC;24/25;33315000.00;6;6;2
+MLS1;Football Club Cincinnati;24/25;29800000.00;4;4;3
+MLS1;Club Internacional de Fútbol Miami;25/26;39000000.00;6;6;1
+MLS1;Los Angeles Football Club;25/26;27835000.00;5;5;2
+MLS1;Toronto FC;25/26;27405000.00;5;5;3
+NL1;FC Groningen;06/07;800000.00;1;1;1
+NL1;Ajax Amsterdam;07/08;7500000.00;1;1;1
+NL1;AZ Alkmaar;07/08;3000000.00;1;1;2
+NL1;PSV Eindhoven;07/08;1000000.00;1;1;3
+NL1;PSV Eindhoven;08/09;2300000.00;1;1;1
+NL1;NEC Nijmegen;08/09;360000.00;1;1;2
+NL1;Heracles Almelo;08/09;300000.00;1;1;3
+NL1;FC Utrecht;09/10;3400000.00;2;2;1
+NL1;FC Twente Enschede;09/10;900000.00;1;1;2
+NL1;SC Heerenveen;10/11;2750000.00;1;1;1
+NL1;FC Twente Enschede;10/11;2400000.00;2;2;2
+NL1;AZ Alkmaar;10/11;1250000.00;1;1;3
+NL1;PSV Eindhoven;11/12;20300000.00;4;4;1
+NL1;FC Twente Enschede;11/12;5500000.00;1;1;2
+NL1;Ajax Amsterdam;11/12;3230000.00;1;1;3
+NL1;FC Twente Enschede;12/13;8300000.00;2;2;1
+NL1;PSV Eindhoven;12/13;2500000.00;1;1;2
+NL1;FC Utrecht;12/13;1450000.00;2;2;3
+NL1;PSV Eindhoven;13/14;5430000.00;2;2;1
+NL1;AZ Alkmaar;13/14;4500000.00;2;2;2
+NL1;Ajax Amsterdam;13/14;3800000.00;1;1;3
+NL1;Ajax Amsterdam;14/15;9000000.00;2;2;1
+NL1;PSV Eindhoven;14/15;5500000.00;1;1;2
+NL1;Feyenoord Rotterdam;14/15;4500000.00;2;2;3
+NL1;PSV Eindhoven;15/16;16800000.00;5;5;1
+NL1;Ajax Amsterdam;15/16;8800000.00;2;2;2
+NL1;Feyenoord Rotterdam;15/16;8000000.00;4;4;3
+NL1;Ajax Amsterdam;16/17;39400000.00;4;4;1
+NL1;PSV Eindhoven;16/17;5250000.00;2;2;2
+NL1;AZ Alkmaar;16/17;3200000.00;2;2;3
+NL1;Feyenoord Rotterdam;17/18;25300000.00;5;5;1
+NL1;Ajax Amsterdam;17/18;22650000.00;5;5;2
+NL1;PSV Eindhoven;17/18;12900000.00;2;2;3
+NL1;Ajax Amsterdam;18/19;52950000.00;5;5;1
+NL1;PSV Eindhoven;18/19;21250000.00;5;5;2
+NL1;AZ Alkmaar;18/19;3300000.00;3;3;3
+NL1;Ajax Amsterdam;19/20;56700000.00;6;6;1
+NL1;PSV Eindhoven;19/20;33500000.00;4;4;2
+NL1;Feyenoord Rotterdam;19/20;11000000.00;2;2;3
+NL1;Ajax Amsterdam;20/21;63200000.00;5;5;1
+NL1;PSV Eindhoven;20/21;17500000.00;3;3;2
+NL1;SC Heerenveen;20/21;3550000.00;4;4;3
+NL1;Ajax Amsterdam;21/22;18500000.00;3;3;1
+NL1;PSV Eindhoven;21/22;12000000.00;3;3;2
+NL1;AZ Alkmaar;21/22;9650000.00;5;5;3
+NL1;Ajax Amsterdam;22/23;108170000.00;8;8;1
+NL1;Feyenoord Rotterdam;22/23;35975000.00;9;9;2
+NL1;AZ Alkmaar;22/23;12490000.00;6;6;3
+NL1;Ajax Amsterdam;23/24;109300000.00;11;11;1
+NL1;PSV Eindhoven;23/24;50850000.00;4;4;2
+NL1;Feyenoord Rotterdam;23/24;36350000.00;8;8;3
+NL1;PSV Eindhoven;24/25;34500000.00;5;5;1
+NL1;Feyenoord Rotterdam;24/25;24850000.00;9;9;2
+NL1;Ajax Amsterdam;24/25;12880000.00;4;4;3
+NL1;PSV Eindhoven;25/26;63800000.00;8;8;1
+NL1;Feyenoord Rotterdam;25/26;57450000.00;9;9;2
+NL1;Ajax Amsterdam;25/26;57250000.00;8;8;3
+NL1;PSV Eindhoven;26/27;5000000.00;1;1;1
+NL1;FC Utrecht;26/27;2000000.00;1;1;2
+NL1;PEC Zwolle;26/27;900000.00;2;2;3
+NO1;Fredrikstad Fotballklubb;08/09;125000.00;1;1;1
+NO1;Aalesunds Fotballklubb;12/13;1000000.00;1;1;1
+NO1;Rosenborg Ballklub;12/13;400000.00;1;1;2
+NO1;Lillestrøm Sportsklubb;12/13;300000.00;1;1;3
+NO1;Molde Fotballklubb;13/14;400000.00;1;1;1
+NO1;Viking Fotballklubb;14/15;270000.00;2;2;1
+NO1;Lillestrøm Sportsklubb;14/15;15000.00;1;1;2
+NO1;Rosenborg Ballklub;15/16;350000.00;1;1;1
+NO1;Rosenborg Ballklub;16/17;1300000.00;2;2;1
+NO1;Strømsgodset IF;16/17;350000.00;1;1;2
+NO1;Tromsø Idrettslag;16/17;212000.00;1;1;3
+NO1;Rosenborg Ballklub;17/18;1200000.00;1;1;1
+NO1;Lillestrøm Sportsklubb;17/18;300000.00;2;2;2
+NO1;Molde Fotballklubb;17/18;260000.00;1;1;3
+NO1;Rosenborg Ballklub;18/19;1100000.00;1;1;1
+NO1;Molde Fotballklubb;18/19;1100000.00;1;1;2
+NO1;Sportsklubben Brann;18/19;800000.00;1;1;3
+NO1;Molde Fotballklubb;19/20;1367000.00;4;4;1
+NO1;Rosenborg Ballklub;19/20;1035000.00;2;2;2
+NO1;Fotballklubben Bodø/Glimt;19/20;65000.00;1;1;3
+NO1;Fotballklubben Bodø/Glimt;20/21;1000000.00;3;3;1
+NO1;Lillestrøm Sportsklubb;20/21;660000.00;4;4;2
+NO1;Rosenborg Ballklub;20/21;530000.00;2;2;3
+NO1;Rosenborg Ballklub;21/22;1900000.00;3;3;1
+NO1;Molde Fotballklubb;21/22;1750000.00;1;1;2
+NO1;Fotballklubben Bodø/Glimt;21/22;1500000.00;2;2;3
+NO1;Fotballklubben Bodø/Glimt;22/23;14400000.00;8;8;1
+NO1;Molde Fotballklubb;22/23;4900000.00;3;3;2
+NO1;Rosenborg Ballklub;22/23;2500000.00;4;4;3
+NO1;Molde Fotballklubb;23/24;9050000.00;8;8;1
+NO1;Fotballklubben Bodø/Glimt;23/24;7915000.00;7;7;2
+NO1;Sportsklubben Brann;23/24;2270000.00;5;5;3
+NO1;Fotballklubben Bodø/Glimt;24/25;7085000.00;6;6;1
+NO1;Molde Fotballklubb;24/25;5960000.00;4;4;2
+NO1;Viking Fotballklubb;24/25;3025000.00;9;9;3
+NO1;Molde Fotballklubb;25/26;8480000.00;7;7;1
+NO1;Fotballklubben Bodø/Glimt;25/26;8000000.00;3;3;2
+NO1;Sportsklubben Brann;25/26;7630000.00;7;7;3
+PO1;FC Porto;04/05;4500000.00;2;2;1
+PO1;SL Benfica;07/08;8000000.00;1;1;1
+PO1;Sporting CP;07/08;2000000.00;1;1;2
+PO1;FC Porto;07/08;720000.00;1;1;3
+PO1;FC Porto;08/09;19000000.00;1;1;1
+PO1;CD Nacional;08/09;680000.00;2;2;2
+PO1;Sporting CP;08/09;150000.00;1;1;3
+PO1;FC Porto;09/10;8230000.00;3;3;1
+PO1;SL Benfica;09/10;4000000.00;1;1;2
+PO1;FC Porto;10/11;25350000.00;4;4;1
+PO1;SL Benfica;10/11;6250000.00;2;2;2
+PO1;Vitória Guimarães SC;10/11;50000.00;1;1;3
+PO1;FC Porto;11/12;29350000.00;3;3;1
+PO1;SL Benfica;11/12;16900000.00;4;4;2
+PO1;Sporting CP;11/12;7000000.00;3;3;3
+PO1;SL Benfica;12/13;11000000.00;1;1;1
+PO1;Sporting CP;12/13;6650000.00;3;3;2
+PO1;FC Porto;12/13;1200000.00;1;1;3
+PO1;SL Benfica;13/14;39100000.00;6;6;1
+PO1;FC Porto;13/14;29400000.00;5;5;2
+PO1;SC Braga;13/14;1176000.00;3;3;3
+PO1;FC Porto;14/15;28050000.00;5;5;1
+PO1;SL Benfica;14/15;16450000.00;5;5;2
+PO1;SC Braga;14/15;2900000.00;2;2;3
+PO1;FC Porto;15/16;46200000.00;7;7;1
+PO1;SL Benfica;15/16;31950000.00;5;5;2
+PO1;Sporting CP;15/16;6400000.00;2;2;3
+PO1;FC Porto;16/17;34650000.00;5;5;1
+PO1;SL Benfica;16/17;27460000.00;6;6;2
+PO1;Sporting CP;16/17;21410000.00;3;3;3
+PO1;Sporting CP;17/18;39440000.00;9;9;1
+PO1;FC Porto;17/18;20000000.00;1;1;2
+PO1;SL Benfica;17/18;6250000.00;4;4;3
+PO1;FC Porto;18/19;29860000.00;8;8;1
+PO1;Sporting CP;18/19;20300000.00;6;6;2
+PO1;SL Benfica;18/19;18640000.00;5;5;3
+PO1;SL Benfica;19/20;64750000.00;5;5;1
+PO1;FC Porto;19/20;63250000.00;8;8;2
+PO1;Sporting CP;19/20;27000000.00;4;4;3
+PO1;SL Benfica;20/21;113000000.00;8;8;1
+PO1;Sporting CP;20/21;38650000.00;4;4;2
+PO1;FC Porto;20/21;23980000.00;4;4;3
+PO1;Sporting CP;21/22;37750000.00;3;3;1
+PO1;FC Porto;21/22;34310000.00;5;5;2
+PO1;SL Benfica;21/22;24500000.00;3;3;3
+PO1;SL Benfica;22/23;111550000.00;8;8;1
+PO1;Sporting CP;22/23;59120000.00;10;10;2
+PO1;FC Porto;22/23;51900000.00;6;6;3
+PO1;SL Benfica;23/24;105700000.00;6;6;1
+PO1;Sporting CP;23/24;75450000.00;6;6;2
+PO1;FC Porto;23/24;58510000.00;5;5;3
+PO1;SL Benfica;24/25;81350000.00;7;7;1
+PO1;FC Porto;24/25;63740000.00;6;6;2
+PO1;Sporting CP;24/25;62020000.00;5;5;3
+PO1;SL Benfica;25/26;106350000.00;8;8;1
+PO1;FC Porto;25/26;100300000.00;9;9;2
+PO1;Sporting CP;25/26;90171000.00;9;9;3
+PO1;Sporting CP;26/27;41250000.00;3;3;1
+PO1;SL Benfica;26/27;20250000.00;1;1;2
+PO1;FC Porto;26/27;18500000.00;2;2;3

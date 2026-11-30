@@ -390,7 +390,6 @@ ORDER BY season_formatted, club_domestic_competition, ranking_biggest_market_val
 
 -- Output F: which clubs had the biggest percentage fall in total market value from one season to the next, in each league?
 
-
 SELECT 
 	club_name,
 	club_domestic_competition,
