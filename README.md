@@ -151,8 +151,6 @@ The raw data needed careful handling. The full list of 17 findings and the decis
 ## Next steps
 
 - Build a **Power BI dashboard** on top of the `clean` schema to present the main results visually (planned).
-- Merge duplicated country labels (such as "Turkey" and "Turkiye") before the relative age analysis.
-- Split `14_q07_additional_analyses.sql` into one script per theme.
 
 ## About
 
